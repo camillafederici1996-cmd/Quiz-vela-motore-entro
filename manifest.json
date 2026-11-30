@@ -1,0 +1,1 @@
+{"name": "Sailing Academy", "short_name": "Sailing", "start_url": "./", "display": "standalone", "background_color": "#edf4f6", "theme_color": "#123c54", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml"}]}
